@@ -1,3 +1,6 @@
+  <?php
+require_once "./Models/BDDConnect.php";
+    ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

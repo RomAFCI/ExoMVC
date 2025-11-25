@@ -1,1 +1,1 @@
-<p>aurevoir</p>
+<p>Au revoir<?php echo " " . $results[0]['Nom'] . " " . $results[0]['Prénom'];?></p>
