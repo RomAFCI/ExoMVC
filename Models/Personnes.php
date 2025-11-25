@@ -26,7 +26,7 @@ class Personnes
         return $this->nom;
     }
 
-     public function getPrenom()
+    public function getPrenom()
     {
         return $this->prenom;
     }
@@ -38,7 +38,7 @@ class Personnes
         return $this->nom;
     }
 
-     public function setPrenom()
+    public function setPrenom()
     {
         return $this->prenom;
     }
